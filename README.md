@@ -2,10 +2,10 @@
 
 **Trust infrastructure for autonomous systems.**
 
-- Website: https://sentinellabs.io
-- Docs: https://docs.sentinellabs.io
-- X: @sentinellabs
-- Email: hello@sentinellabs.io
+- Website: https://sentinels.today
+- Docs: https://sentinels.today/docs
+- X: @sentinelstoday
+- Email: admin@sentinels.today
 
 ---
 
