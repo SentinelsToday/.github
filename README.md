@@ -1,4 +1,4 @@
-# Sentinel Labs
+# Sentinels
 
 **Trust infrastructure for autonomous systems.**
 
@@ -9,7 +9,7 @@
 
 ---
 
-# Sentinel Labs
+# Sentinels
 
 > Trust is a design decision.
 
